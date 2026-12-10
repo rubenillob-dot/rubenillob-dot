@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- ================= HERO BANNER ================= -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f19,50:4f46e5,100:06b6d4&height=210&section=header&text=Rub%C3%A9n%20Barrado%20Pastor&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20%26%20Web%20Developer%20%7C%20Multiplatform%20%26%20Real-Time%20Systems&descAlignY=60&descSize=17&animation=fadeIn" alt="Rubén Barrado Pastor - Software & Web Developer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b0f19,50:4f46e5,100:06b6d4&height=210&section=header&text=Rub%C3%A9n%20Barrado%20Pastor&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20%C2%B7%20Web%20Developer%20%7C%20Multiplatform%20%C2%B7%20Real-Time%20Systems&descAlignY=60&descSize=17&animation=fadeIn" alt="Rubén Barrado Pastor - Software & Web Developer" />
 
 <!-- ================= TYPING SUBTITLE ================= -->
 <a href="https://rubenillob-dot.github.io/Portafolio/">
@@ -16,7 +16,7 @@
     <img src="https://img.shields.io/badge/Portafolio_Web-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio Web" />
   </a>
   <a href="https://www.linkedin.com/in/ruben-barrado-pastor-660102370">
-    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+" alt="LinkedIn" />
   </a>
   <a href="mailto:rubenillob@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -55,7 +55,7 @@ const developer = {
 <div align="center">
 
 <a href="https://rubenillob-dot.github.io/Portafolio/">
-  <img width="85%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:0f172a,50:4f46e5,100:06b6d4&height=120&text=Explora%20mi%20Portafolio%20Web&fontSize=28&fontColor=ffffff&fontAlignY=44&desc=rubenillob-dot.github.io/Portafolio%20%C2%B7%20Proyectos%2C%20Stack%20%26%20Contacto&descAlignY=72&descSize=14" alt="Explora el Portafolio Web de Rubén Barrado Pastor" />
+  <img width="85%" src="https://capsule-render.vercel.app/api?type=rounded&color=0:0f172a,50:4f46e5,100:06b6d4&height=120&text=Explora%20mi%20Portafolio%20Web&fontSize=28&fontColor=ffffff&fontAlignY=44&desc=rubenillob-dot.github.io/Portafolio%20%C2%B7%20Proyectos%2C%20Stack%20y%20Contacto&descAlignY=72&descSize=14" alt="Explora el Portafolio Web de Rubén Barrado Pastor" />
 </a>
 
 <p>
@@ -156,7 +156,7 @@ const developer = {
     <img src="https://img.shields.io/badge/Portafolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" />
   </a>
   <a href="https://www.linkedin.com/in/ruben-barrado-pastor-660102370">
-    <img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+" alt="LinkedIn" />
   </a>
   <a href="https://github.com/rubenillob-dot">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
