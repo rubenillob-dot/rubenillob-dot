@@ -38,16 +38,6 @@ Soy **Rubén Barrado Pastor**, **Software & Web Developer** afincado en Madrid y
 - 🤖 **Automatización & IA:** Agentes autónomos de código, extensiones **Chrome Manifest V3** integradas con **Gemini API** y scripts de productividad.
 - 🎮 **Streaming & OBS:** Desarrollador técnico para comunidades en directo (como **[ImArixu](https://www.twitch.tv/imarixu)** en Twitch), creando galas interactivas, overlays y herramientas para **OBS Studio**.
 
-```ts
-const developer = {
-  nombre: "Rubén Barrado Pastor",
-  rol: "Software & Web Developer",
-  ubicacion: "Madrid, España",
-  enfoque: ["Full-Stack Web", "Backend & Automatización", "IA Aplicada", "Real-Time Streaming"],
-  disponible: true
-};
-```
-
 ---
 
 ## 🌐 Portafolio Web
