@@ -5,23 +5,26 @@
 
 <!-- ================= TYPING SUBTITLE ================= -->
 <a href="https://rubenillob-dot.github.io/Portafolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=818CF8&center=true&vCenter=true&width=680&lines=Software+%26+Web+Developer+%7C+T%C3%A9cnico+en+DAM;Arquitectura+Backend%2C+Automatizaci%C3%B3n+%26+IA;Experiencias+Interactivas+en+Tiempo+Real+para+Streaming;Java+%C2%B7+Kotlin+%C2%B7+Python+%C2%B7+TypeScript+%C2%B7+React+%C2%B7+Odoo" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=818CF8&center=true&vCenter=true&width=680&lines=Software+%26+Web+Developer+%7C+T%C3%A9cnico+en+DAM;Creador+de+ArixuMusic+%C2%B7+Reproductor+Android+%26+Web;Arquitectura+Backend%2C+Automatizaci%C3%B3n+%26+IA;Experiencias+Interactivas+en+Tiempo+Real+para+Streaming;Java+%C2%B7+Kotlin+%C2%B7+Python+%C2%B7+TypeScript+%C2%B7+React+%C2%B7+Odoo" alt="Typing SVG" />
 </a>
 
 <br/>
 
 <!-- ================= QUICK ACTION BADGES ================= -->
 <p align="center">
+  <a href="https://rubenillob-dot.github.io/ArixuMusic-Web/">
+    <img src="assets/badges/arixumusic-app.svg" alt="ArixuMusic App" />
+  </a>
   <a href="https://rubenillob-dot.github.io/Portafolio/">
-    <img src="https://img.shields.io/badge/Portafolio_Web-6366F1?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio Web" />
+    <img src="assets/badges/portafolio-web.svg" alt="Portafolio Web" />
   </a>
   <a href="https://www.linkedin.com/in/ruben-barrado-pastor-660102370">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+" alt="LinkedIn" />
+    <img src="assets/badges/linkedin.svg" alt="LinkedIn" />
   </a>
   <a href="mailto:rubenillob@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="assets/badges/email.svg" alt="Email" />
   </a>
-  <img src="https://img.shields.io/badge/Madrid,_ES-0F172A?style=for-the-badge&logo=googlemaps&logoColor=06B6D4" alt="Madrid, España" />
+  <img src="assets/badges/madrid.svg" alt="Madrid, España" />
   <img src="https://komarev.com/ghpvc/?username=rubenillob-dot&label=VISITAS&color=6366f1&style=for-the-badge" alt="Visitas al perfil" />
 </p>
 
@@ -33,10 +36,70 @@
 
 Soy **Rubén Barrado Pastor**, **Software & Web Developer** afincado en Madrid y **Técnico en Desarrollo de Aplicaciones Multiplataforma (DAM)**. Construyo software limpio y escalable conectando arquitectura backend, automatización e interfaces interactivas en tiempo real.
 
+- 🎵 **Producto Propio — ArixuMusic:** Creador de mi propia aplicación de reproductor de música multiplataforma (**Android** y **Web PWA**) con su propia web oficial de descarga, letras sincronizadas, modo vinilo y reproducción nativa con **Media3/ExoPlayer**.
 - ⚙️ **Backend & Arquitectura:** Desarrollo estructurado bajo principios **SOLID** en **Java**, **Kotlin** y **Python**, bases de datos **SQL** y módulos empresariales en **Odoo ERP**.
 - 🌐 **Multiplataforma & Web UI:** Aplicaciones modernas con **React, TypeScript y Vite**, apps nativas/web con **Compose Multiplatform**, rigs vectoriales SVG y paneles reactivos preparados para producción.
 - 🤖 **Automatización & IA:** Agentes autónomos de código, extensiones **Chrome Manifest V3** integradas con **Gemini API** y scripts de productividad.
 - 🎮 **Streaming & OBS:** Desarrollador técnico para comunidades en directo (como **[ImArixu](https://www.twitch.tv/imarixu)** en Twitch), creando galas interactivas, overlays y herramientas para **OBS Studio**.
+
+---
+
+## 🎵 Mi App Destacada: ArixuMusic
+
+<div align="center">
+
+<a href="https://rubenillob-dot.github.io/ArixuMusic-Web/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rubenillob-dot/ArixuMusic-Web/main/public/assets/branding/arixumusic-logo-oscuro.webp" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rubenillob-dot/ArixuMusic-Web/main/public/assets/branding/arixumusic-logo-claro.webp" />
+    <img src="https://raw.githubusercontent.com/rubenillob-dot/ArixuMusic-Web/main/public/assets/branding/arixumusic-logo-oscuro.webp" alt="Logo oficial de ArixuMusic" width="104" height="104" />
+  </picture>
+</a>
+
+<h3>ArixuMusic · Reproductor de Música Propio (Android & Web PWA)</h3>
+
+<p>
+  Mi propia app de reproductor de música multiplataforma creada para la comunidad de <strong><a href="https://www.twitch.tv/imarixu">ImArixu</a></strong>, disponible para <strong>descargar gratis desde su propia web oficial</strong> (APK firmado para Android) o instalar al instante como <strong>Web App (PWA)</strong> en iOS y escritorio.
+</p>
+
+<p>
+  <code>42 canciones</code> · <code>4 eras</code> · <code>5 playlists</code> · <code>Letras sincronizadas</code> · <code>Modo Vinilo</code> · <code>Audio en 2.º plano (Media3)</code> · <code>100% local y sin anuncios</code>
+</p>
+
+<br/>
+
+<p align="center">
+  <a href="https://rubenillob-dot.github.io/ArixuMusic-Web/">
+    <img src="https://raw.githubusercontent.com/rubenillob-dot/ArixuMusic-Web/main/public/assets/screenshots/screen-player.webp" alt="ArixuMusic - Reproductor inmersivo" width="210" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://rubenillob-dot.github.io/ArixuMusic-Web/">
+    <img src="https://raw.githubusercontent.com/rubenillob-dot/ArixuMusic-Web/main/public/assets/screenshots/screen-vinyl.webp" alt="ArixuMusic - Modo Vinilo" width="210" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://rubenillob-dot.github.io/ArixuMusic-Web/">
+    <img src="https://raw.githubusercontent.com/rubenillob-dot/ArixuMusic-Web/main/public/assets/screenshots/screen-lyrics.webp" alt="ArixuMusic - Letras sincronizadas" width="210" />
+  </a>
+</p>
+
+<br/>
+
+<p align="center">
+  <a href="https://rubenillob-dot.github.io/ArixuMusic-Web/">
+    <img src="assets/badges/descargar-arixumusic.svg" alt="Descargar ArixuMusic en la Web Oficial" />
+  </a>
+  <a href="https://rubenillob-dot.github.io/ArixuMusic/">
+    <img src="assets/badges/abrir-arixumusic-pwa.svg" alt="Abrir ArixuMusic Web App (PWA)" />
+  </a>
+  <a href="https://github.com/rubenillob-dot/ArixuMusic">
+    <img src="assets/badges/codigo-app.svg" alt="Código fuente de ArixuMusic" />
+  </a>
+  <a href="https://github.com/rubenillob-dot/ArixuMusic-Web">
+    <img src="assets/badges/codigo-web.svg" alt="Código fuente de ArixuMusic Web" />
+  </a>
+</p>
+
+</div>
 
 ---
 
@@ -54,10 +117,10 @@ Soy **Rubén Barrado Pastor**, **Software & Web Developer** afincado en Madrid y
 
 <p>
   <a href="https://rubenillob-dot.github.io/Portafolio/">
-    <img src="https://img.shields.io/badge/Entrar_al_Portafolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Entrar al Portafolio" />
+    <img src="assets/badges/entrar-portafolio.svg" alt="Entrar al Portafolio" />
   </a>
   <a href="https://github.com/rubenillob-dot/Portafolio">
-    <img src="https://img.shields.io/badge/Ver_C%C3%B3digo_Fuente-181717?style=for-the-badge&logo=github&logoColor=white" alt="Ver Código Fuente del Portafolio" />
+    <img src="assets/badges/ver-codigo-fuente.svg" alt="Ver Código Fuente del Portafolio" />
   </a>
 </p>
 
@@ -68,21 +131,32 @@ Soy **Rubén Barrado Pastor**, **Software & Web Developer** afincado en Madrid y
 ## 🛠️ Stack Tecnológico
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,kotlin,python,ts,js,react,vite,tailwind,html,css,android,nodejs,postgres,mysql,git,github,linux,vscode&perline=9&theme=dark" alt="Tech Stack Icons" />
+  <img src="assets/tech-stack.svg" alt="Tech Stack Icons" />
 </div>
 
 <br/>
 
 | Categoría | Tecnologías y Herramientas |
 | :--- | :--- |
-| **Lenguajes** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white) |
-| **Frontend, Mobile & UI** | ![Compose Multiplatform](https://img.shields.io/badge/Compose_Multiplatform-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black) ![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white) ![Chrome Extensions](https://img.shields.io/badge/Manifest_V3-4285F4?style=flat-square&logo=googlechrome&logoColor=white) |
-| **Backend, Datos & ERP** | ![Odoo](https://img.shields.io/badge/Odoo_ERP-714B67?style=flat-square&logo=odoo&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
-| **DevOps, IA & Ecosistema** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Gradle](https://img.shields.io/badge/Gradle-02303A?style=flat-square&logo=gradle&logoColor=white) ![Fedora Linux](https://img.shields.io/badge/Fedora_Linux-51A2DA?style=flat-square&logo=fedora&logoColor=white) ![Gemini API](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![OBS Studio](https://img.shields.io/badge/OBS_Studio-302E31?style=flat-square&logo=obsstudio&logoColor=white) ![VS Code](https://custom-icon-badges.demolab.com/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white) |
+| **Lenguajes** | ![Java](assets/badges/java.svg) ![Kotlin](assets/badges/kotlin.svg) ![Python](assets/badges/python.svg) ![TypeScript](assets/badges/typescript.svg) ![JavaScript](assets/badges/javascript.svg) ![SQL](assets/badges/sql.svg) ![HTML5](assets/badges/html5.svg) ![CSS3](assets/badges/css3.svg) |
+| **Frontend, Mobile & UI** | ![Compose Multiplatform](assets/badges/compose-multiplatform.svg) ![Android](assets/badges/android.svg) ![React](assets/badges/react.svg) ![Vite](assets/badges/vite.svg) ![Tailwind CSS](assets/badges/tailwind-css.svg) ![Vitest](assets/badges/vitest.svg) ![Chrome Extensions](assets/badges/manifest-v3.svg) |
+| **Backend, Datos & ERP** | ![Odoo](assets/badges/odoo-erp.svg) ![Node.js](assets/badges/nodejs.svg) ![PostgreSQL](assets/badges/postgresql.svg) ![MySQL](assets/badges/mysql.svg) |
+| **DevOps, IA & Ecosistema** | ![Git](assets/badges/git.svg) ![GitHub Actions](assets/badges/github-actions.svg) ![Gradle](assets/badges/gradle.svg) ![Fedora Linux](assets/badges/fedora-linux.svg) ![Gemini API](assets/badges/gemini-api.svg) ![OBS Studio](assets/badges/obs-studio.svg) ![VS Code](assets/badges/vscode.svg) |
 
 ---
 
 ## 🚀 Proyectos Destacados
+
+### 📱 Aplicaciones Multiplataforma, Web & Experiencias en Tiempo Real
+
+| Proyecto | Descripción | Stack | Enlace |
+| :--- | :--- | :--- | :---: |
+| **[ArixuMusic](https://github.com/rubenillob-dot/ArixuMusic)** | Reproductor de música propio multiplataforma (**Android** y **Web PWA**) con catálogo de 42 canciones, letras sincronizadas, modo vinilo, caché local y audio con **Media3/ExoPlayer**. | `Kotlin` `Compose Multiplatform` `Ktor` `Media3` | [Descargar](https://rubenillob-dot.github.io/ArixuMusic-Web/) · [Web App](https://rubenillob-dot.github.io/ArixuMusic/) · [Código](https://github.com/rubenillob-dot/ArixuMusic) |
+| **[ArixuMusic-Web](https://github.com/rubenillob-dot/ArixuMusic-Web)** | Web oficial de presentación y centro de descargas de **ArixuMusic** (APK Android v1.0.0 e iOS/PC PWA) con hero WebGL, vinilo 3D y visor interactivo de 13 pantallas reales. | `React` `TypeScript` `Vite` `Tailwind v4` `WebGL` | [Web](https://rubenillob-dot.github.io/ArixuMusic-Web/) · [Código](https://github.com/rubenillob-dot/ArixuMusic-Web) |
+| **[Operacion-temazo-Navideno](https://github.com/rubenillob-dot/Operacion-temazo-Navideno)** | Aplicación web interactiva para gala musical en directo en Twitch con puntuaciones automatizadas, pases de oro, testing unitario y arquitectura moderna. | `React 19` `TypeScript` `Vite` `Vitest` | [Código](https://github.com/rubenillob-dot/Operacion-temazo-Navideno) |
+| **[simba-vtuber](https://github.com/rubenillob-dot/simba-vtuber)** | Estudio VTuber web modular con rig vectorial SVG articulado por capas, físicas secundarias tipo Live2D, reactividad por micrófono en tiempo real y laboratorio QA. | `JavaScript` `SVG Rig` `Web Audio` | [Código](https://github.com/rubenillob-dot/simba-vtuber) |
+| **[Calendario-Ari-Navidad](https://github.com/rubenillob-dot/Calendario-Ari-Navidad)** | Experiencia web interactiva de calendario de adviento con dinámicas personalizadas para la comunidad de directo. | `JavaScript` `HTML5` `CSS3` | [Código](https://github.com/rubenillob-dot/Calendario-Ari-Navidad) |
+| **[Consultorio-Amor](https://github.com/rubenillob-dot/Consultorio-Amor)** | Plataforma interactiva en tiempo real para recopilar, moderar y mostrar en pantalla dinámicas comunitarias durante los directos. | `JavaScript` `HTML5` `CSS3` | [Código](https://github.com/rubenillob-dot/Consultorio-Amor) |
 
 ### ⚙️ Ingeniería de Software, IA & Automatización
 
@@ -92,16 +166,6 @@ Soy **Rubén Barrado Pastor**, **Software & Web Developer** afincado en Madrid y
 | **[AutoPDF2MD](https://github.com/rubenillob-dot/Extension-pdf)** | Extensión de navegador (**Manifest V3**) que intercepta descargas PDF, las procesa automáticamente mediante **Gemini API** y exporta su resolución estructurada en Markdown. | `JavaScript` `Manifest V3` `Gemini AI` | [Código](https://github.com/rubenillob-dot/Extension-pdf) |
 | **[obs-starter-pack](https://github.com/rubenillob-dot/obs-starter-pack)** | Herramienta en Python 100% local que genera overlays RGBA a medida y sincroniza colecciones de escenas de **OBS Studio** con sistema de backups automáticos. | `Python` `OBS Studio` `Automation` | [Código](https://github.com/rubenillob-dot/obs-starter-pack) |
 | **[ERP-Odoo](https://github.com/rubenillob-dot/ERP-Odoo)** | Despliegue, configuración y desarrollo de módulos empresariales personalizados sobre la arquitectura modular de Odoo. | `Python` `Odoo` `PostgreSQL` | [Código](https://github.com/rubenillob-dot/ERP-Odoo) |
-
-### 📱 Aplicaciones Multiplataforma, Web & Experiencias en Tiempo Real
-
-| Proyecto | Descripción | Stack | Enlace |
-| :--- | :--- | :--- | :---: |
-| **[ArixuMusic](https://github.com/rubenillob-dot/ArixuMusic)** | Reproductor de música multiplataforma (**Android** y **Web**) con catálogo remoto, caché local, biblioteca personalizada, reproducción con **Media3/ExoPlayer** y tests unitarios. | `Kotlin` `Compose Multiplatform` `Ktor` `Media3` | [Código](https://github.com/rubenillob-dot/ArixuMusic) |
-| **[Operacion-temazo-Navideno](https://github.com/rubenillob-dot/Operacion-temazo-Navideno)** | Aplicación web interactiva para gala musical en directo en Twitch con puntuaciones automatizadas, pases de oro, testing unitario y arquitectura moderna. | `React 19` `TypeScript` `Vite` `Vitest` | [Código](https://github.com/rubenillob-dot/Operacion-temazo-Navideno) |
-| **[simba-vtuber](https://github.com/rubenillob-dot/simba-vtuber)** | Estudio VTuber web modular con rig vectorial SVG articulado por capas, físicas secundarias tipo Live2D, reactividad por micrófono en tiempo real y laboratorio QA. | `JavaScript` `SVG Rig` `Web Audio` | [Código](https://github.com/rubenillob-dot/simba-vtuber) |
-| **[Calendario-Ari-Navidad](https://github.com/rubenillob-dot/Calendario-Ari-Navidad)** | Experiencia web interactiva de calendario de adviento con dinámicas personalizadas para la comunidad de directo. | `JavaScript` `HTML5` `CSS3` | [Código](https://github.com/rubenillob-dot/Calendario-Ari-Navidad) |
-| **[Consultorio-Amor](https://github.com/rubenillob-dot/Consultorio-Amor)** | Plataforma interactiva en tiempo real para recopilar, moderar y mostrar en pantalla dinámicas comunitarias durante los directos. | `JavaScript` `HTML5` `CSS3` | [Código](https://github.com/rubenillob-dot/Consultorio-Amor) |
 
 ---
 
@@ -121,7 +185,7 @@ Soy **Rubén Barrado Pastor**, **Software & Web Developer** afincado en Madrid y
   <img width="47%" src="https://github-readme-stats-fast.vercel.app/api?username=rubenillob-dot&show_icons=true&locale=es&bg_color=0d1117&border_color=30363d&title_color=818cf8&icon_color=06b6d4&text_color=c9d1d9&ring_color=6366f1&border_radius=10" alt="Estadísticas de GitHub de rubenillob-dot" />
 </a>
 <a href="https://github.com/rubenillob-dot">
-  <img width="49.5%" src="https://streak-stats.demolab.com?user=rubenillob-dot&locale=es&background=0D1117&border=30363D&stroke=30363D&ring=6366F1&fire=06B6D4&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=818CF8&sideLabels=818CF8&dates=8B949E&border_radius=10" alt="Racha de contribuciones de rubenillob-dot" />
+  <img width="49.5%" src="https://github-readme-streak-stats-eight.vercel.app/?user=rubenillob-dot&locale=es&background=0D1117&border=30363D&stroke=30363D&ring=6366F1&fire=06B6D4&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=818CF8&sideLabels=818CF8&dates=8B949E&border_radius=10" alt="Racha de contribuciones de rubenillob-dot" />
 </a>
 
 <br/>
@@ -144,16 +208,16 @@ Soy **Rubén Barrado Pastor**, **Software & Web Developer** afincado en Madrid y
 
 <div align="center">
   <a href="https://rubenillob-dot.github.io/Portafolio/">
-    <img src="https://img.shields.io/badge/Portafolio-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portafolio" />
+    <img src="assets/badges/portafolio.svg" alt="Portafolio" />
   </a>
   <a href="https://www.linkedin.com/in/ruben-barrado-pastor-660102370">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2EyLjA2MiAyLjA2MiAwIDAxLTIuMDYzLTIuMDY1IDIuMDY0IDIuMDY0IDAgMTEyLjA2MyAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8+PC9zdmc+" alt="LinkedIn" />
+    <img src="assets/badges/linkedin.svg" alt="LinkedIn" />
   </a>
   <a href="https://github.com/rubenillob-dot">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="assets/badges/github.svg" alt="GitHub" />
   </a>
   <a href="mailto:rubenillob@gmail.com">
-    <img src="https://img.shields.io/badge/rubenillob@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="assets/badges/email-full.svg" alt="Email" />
   </a>
 </div>
 
