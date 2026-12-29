@@ -5,7 +5,7 @@
 
 <!-- ================= TYPING SUBTITLE ================= -->
 <a href="https://rubenillob-dot.github.io/Portafolio/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=818CF8&center=true&vCenter=true&width=680&lines=Software+%26+Web+Developer+%7C+T%C3%A9cnico+en+DAM;Creador+de+ArixuMusic+%C2%B7+Reproductor+Android+%26+Web;Arquitectura+Backend%2C+Automatizaci%C3%B3n+%26+IA;Experiencias+Interactivas+en+Tiempo+Real+para+Streaming;Java+%C2%B7+Kotlin+%C2%B7+Python+%C2%B7+TypeScript+%C2%B7+React+%C2%B7+Odoo" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=1000&color=818CF8&center=true&vCenter=true&width=680&lines=Software+%26+Web+Developer+%7C+T%C3%A9cnico+en+DAM;Creador+de+ArixuMusic+%C2%B7+Reproductor+Android+%26+Web;Arquitectura+Backend%2C+Automatizaci%C3%B3n+%26+IA;Videojuegos+2D+en+Unity+%26+Experiencias+en+Tiempo+Real;Java+%C2%B7+Kotlin+%C2%B7+C%23+%C2%B7+Python+%C2%B7+TypeScript+%C2%B7+React+%C2%B7+Unity" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -37,8 +37,8 @@
 Soy **Rubén Barrado Pastor**, **Software & Web Developer** afincado en Madrid y **Técnico en Desarrollo de Aplicaciones Multiplataforma (DAM)**. Construyo software limpio y escalable conectando arquitectura backend, automatización e interfaces interactivas en tiempo real.
 
 - 🎵 **Producto Propio — ArixuMusic:** Creador de mi propia aplicación de reproductor de música multiplataforma (**Android** y **Web PWA**) con su propia web oficial de descarga, letras sincronizadas, modo vinilo y reproducción nativa con **Media3/ExoPlayer**.
-- ⚙️ **Backend & Arquitectura:** Desarrollo estructurado bajo principios **SOLID** en **Java**, **Kotlin** y **Python**, bases de datos **SQL** y módulos empresariales en **Odoo ERP**.
-- 🌐 **Multiplataforma & Web UI:** Aplicaciones modernas con **React, TypeScript y Vite**, apps nativas/web con **Compose Multiplatform**, rigs vectoriales SVG y paneles reactivos preparados para producción.
+- ⚙️ **Backend & Arquitectura:** Desarrollo estructurado bajo principios **SOLID** en **Java**, **Kotlin**, **C#** y **Python**, bases de datos **SQL** y módulos empresariales en **Odoo ERP**.
+- 🌐 **Multiplataforma, Web UI & Videojuegos:** Aplicaciones modernas con **React, TypeScript y Vite**, apps nativas/web con **Compose Multiplatform** y **.NET MAUI (XAML)**, juegos 2D para Android y PC en **Unity (URP & ShaderLab)**, rigs vectoriales SVG y paneles reactivos para producción.
 - 🤖 **Automatización & IA:** Agentes autónomos de código, extensiones **Chrome Manifest V3** integradas con **Gemini API** y scripts de productividad.
 - 🎮 **Streaming & OBS:** Desarrollador técnico para comunidades en directo (como **[ImArixu](https://www.twitch.tv/imarixu)** en Twitch), creando galas interactivas, overlays y herramientas para **OBS Studio**.
 
@@ -138,8 +138,8 @@ Soy **Rubén Barrado Pastor**, **Software & Web Developer** afincado en Madrid y
 
 | Categoría | Tecnologías y Herramientas |
 | :--- | :--- |
-| **Lenguajes** | ![Java](assets/badges/java.svg) ![Kotlin](assets/badges/kotlin.svg) ![Python](assets/badges/python.svg) ![TypeScript](assets/badges/typescript.svg) ![JavaScript](assets/badges/javascript.svg) ![SQL](assets/badges/sql.svg) ![HTML5](assets/badges/html5.svg) ![CSS3](assets/badges/css3.svg) |
-| **Frontend, Mobile & UI** | ![Compose Multiplatform](assets/badges/compose-multiplatform.svg) ![Android](assets/badges/android.svg) ![React](assets/badges/react.svg) ![Vite](assets/badges/vite.svg) ![Tailwind CSS](assets/badges/tailwind-css.svg) ![Vitest](assets/badges/vitest.svg) ![Chrome Extensions](assets/badges/manifest-v3.svg) |
+| **Lenguajes** | ![Java](assets/badges/java.svg) ![Kotlin](assets/badges/kotlin.svg) ![C#](assets/badges/csharp.svg) ![Python](assets/badges/python.svg) ![TypeScript](assets/badges/typescript.svg) ![JavaScript](assets/badges/javascript.svg) ![SQL](assets/badges/sql.svg) ![XAML](assets/badges/xaml.svg) ![ShaderLab / HLSL](assets/badges/shaderlab.svg) ![HTML5](assets/badges/html5.svg) ![CSS3](assets/badges/css3.svg) |
+| **Frontend, Mobile & Game Dev** | ![Compose Multiplatform](assets/badges/compose-multiplatform.svg) ![Android](assets/badges/android.svg) ![Unity 2D](assets/badges/unity.svg) ![.NET MAUI](assets/badges/dotnet-maui.svg) ![React](assets/badges/react.svg) ![Vite](assets/badges/vite.svg) ![Tailwind CSS](assets/badges/tailwind-css.svg) ![Vitest](assets/badges/vitest.svg) ![Chrome Extensions](assets/badges/manifest-v3.svg) |
 | **Backend, Datos & ERP** | ![Odoo](assets/badges/odoo-erp.svg) ![Node.js](assets/badges/nodejs.svg) ![PostgreSQL](assets/badges/postgresql.svg) ![MySQL](assets/badges/mysql.svg) |
 | **DevOps, IA & Ecosistema** | ![Git](assets/badges/git.svg) ![GitHub Actions](assets/badges/github-actions.svg) ![Gradle](assets/badges/gradle.svg) ![Fedora Linux](assets/badges/fedora-linux.svg) ![Gemini API](assets/badges/gemini-api.svg) ![OBS Studio](assets/badges/obs-studio.svg) ![VS Code](assets/badges/vscode.svg) |
 
@@ -147,12 +147,13 @@ Soy **Rubén Barrado Pastor**, **Software & Web Developer** afincado en Madrid y
 
 ## 🚀 Proyectos Destacados
 
-### 📱 Aplicaciones Multiplataforma, Web & Experiencias en Tiempo Real
+### 📱 Aplicaciones Multiplataforma, Videojuegos & Experiencias en Tiempo Real
 
 | Proyecto | Descripción | Stack | Enlace |
 | :--- | :--- | :--- | :---: |
 | **[ArixuMusic](https://github.com/rubenillob-dot/ArixuMusic)** | Reproductor de música propio multiplataforma (**Android** y **Web PWA**) con catálogo de 42 canciones, letras sincronizadas, modo vinilo, caché local y audio con **Media3/ExoPlayer**. | `Kotlin` `Compose Multiplatform` `Ktor` `Media3` | [Descargar](https://rubenillob-dot.github.io/ArixuMusic-Web/) · [Web App](https://rubenillob-dot.github.io/ArixuMusic/) · [Código](https://github.com/rubenillob-dot/ArixuMusic) |
 | **[ArixuMusic-Web](https://github.com/rubenillob-dot/ArixuMusic-Web)** | Web oficial de presentación y centro de descargas de **ArixuMusic** (APK Android v1.0.0 e iOS/PC PWA) con hero WebGL, vinilo 3D y visor interactivo de 13 pantallas reales. | `React` `TypeScript` `Vite` `Tailwind v4` `WebGL` | [Web](https://rubenillob-dot.github.io/ArixuMusic-Web/) · [Código](https://github.com/rubenillob-dot/ArixuMusic-Web) |
+| **[unity-2d-arixu](https://github.com/rubenillob-dot/unity-2d-arixu)** | Juego arcade 2D multiplataforma (**Android** y **PC**) en Unity URP con arsenal modular por `ScriptableObjects`, 3 jefes con mecánicas de parry, tienda de estilos persistente y controles táctiles. | `C#` `Unity 2D` `URP` `ShaderLab` | [Código](https://github.com/rubenillob-dot/unity-2d-arixu) |
 | **[Operacion-temazo-Navideno](https://github.com/rubenillob-dot/Operacion-temazo-Navideno)** | Aplicación web interactiva para gala musical en directo en Twitch con puntuaciones automatizadas, pases de oro, testing unitario y arquitectura moderna. | `React 19` `TypeScript` `Vite` `Vitest` | [Código](https://github.com/rubenillob-dot/Operacion-temazo-Navideno) |
 | **[simba-vtuber](https://github.com/rubenillob-dot/simba-vtuber)** | Estudio VTuber web modular con rig vectorial SVG articulado por capas, físicas secundarias tipo Live2D, reactividad por micrófono en tiempo real y laboratorio QA. | `JavaScript` `SVG Rig` `Web Audio` | [Código](https://github.com/rubenillob-dot/simba-vtuber) |
 | **[Calendario-Ari-Navidad](https://github.com/rubenillob-dot/Calendario-Ari-Navidad)** | Experiencia web interactiva de calendario de adviento con dinámicas personalizadas para la comunidad de directo. | `JavaScript` `HTML5` `CSS3` | [Código](https://github.com/rubenillob-dot/Calendario-Ari-Navidad) |
@@ -190,12 +191,12 @@ Soy **Rubén Barrado Pastor**, **Software & Web Developer** afincado en Madrid y
 
 <br/>
 
-<!-- Fila 2: Lenguajes más usados + Horas de mayor actividad (UTC+1 Madrid) -->
+<!-- Fila 2: Lenguajes más usados + Horas de mayor productividad (UTC+1 Madrid, SVG local autoactualizado) -->
 <a href="https://github.com/rubenillob-dot?tab=repositories">
-  <img width="52%" src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=rubenillob-dot&locale=es&layout=compact&langs_count=8&card_width=380&bg_color=0d1117&border_color=30363d&title_color=818cf8&text_color=c9d1d9&border_radius=10" alt="Lenguajes más usados de rubenillob-dot" />
+  <img width="48.5%" src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=rubenillob-dot&locale=es&layout=compact&langs_count=10&card_width=380&bg_color=0d1117&border_color=30363d&title_color=818cf8&text_color=c9d1d9&border_radius=10" alt="Lenguajes más usados de rubenillob-dot" />
 </a>
 <a href="https://github.com/rubenillob-dot">
-  <img width="44%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=rubenillob-dot&theme=github_dark&utcOffset=1" alt="Horas de mayor productividad de rubenillob-dot (UTC+1)" />
+  <img width="48.5%" src="assets/stats/productive-time.svg" alt="Horas de mayor productividad de rubenillob-dot (UTC+1)" />
 </a>
 
 </div>

@@ -1,0 +1,41 @@
+name: Update Productive Time Chart
+
+on:
+  schedule:
+    # Actualización diaria automática a las 03:30 UTC
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate productive time SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: rubenillob-dot
+          UTC_OFFSET_HOURS: "1"
+        run: python scripts/generate_productive_time.py
+
+      - name: Commit updated chart if changed
+        run: |
+          if git diff --quiet assets/stats/productive-time.svg; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats/productive-time.svg
+          git commit -m "chore(stats): actualizar gráfica de horas de mayor productividad"
+          git push
