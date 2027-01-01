@@ -1,6 +1,6 @@
 <svg width="380" height="215" viewBox="0 0 380 215" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleId descId">
   <title id="titleId">Horas de mayor productividad de rubenillob-dot (UTC+1)</title>
-  <desc id="descId">Distribución de 661 commits por hora del día en horario local (UTC+1). Pico de actividad entre las 16:00 y las 17:00.</desc>
+  <desc id="descId">Distribución de 669 commits por hora del día en horario local (UTC+1). Pico de actividad entre las 16:00 y las 17:00.</desc>
   <defs>
     <linearGradient id="barGrad" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#818cf8"/>
@@ -57,14 +57,14 @@
     <rect x="176.62" y="155.73" width="9.01" height="10.27" rx="2.5" fill="url(#barGrad)"><title>10:00 - 7 commits</title></rect>
     <rect x="189.87" y="129.33" width="9.01" height="36.67" rx="2.5" fill="url(#barGrad)"><title>11:00 - 25 commits</title></rect>
     <rect x="203.12" y="98.53" width="9.01" height="67.47" rx="2.5" fill="url(#barGrad)"><title>12:00 - 46 commits</title></rect>
-    <rect x="216.37" y="86.80" width="9.01" height="79.20" rx="2.5" fill="url(#barGrad)"><title>13:00 - 54 commits</title></rect>
+    <rect x="216.37" y="76.53" width="9.01" height="89.47" rx="2.5" fill="url(#barGrad)"><title>13:00 - 61 commits</title></rect>
     <rect x="229.62" y="120.53" width="9.01" height="45.47" rx="2.5" fill="url(#barGrad)"><title>14:00 - 31 commits</title></rect>
     <rect x="242.87" y="98.53" width="9.01" height="67.47" rx="2.5" fill="url(#barGrad)"><title>15:00 - 46 commits</title></rect>
-    <rect x="256.12" y="60.40" width="9.01" height="105.60" rx="2.5" fill="url(#barPeak)"><title>16:00 - 72 commits</title></rect>
+    <rect x="256.12" y="58.93" width="9.01" height="107.07" rx="2.5" fill="url(#barPeak)"><title>16:00 - 73 commits</title></rect>
     <rect x="269.37" y="61.87" width="9.01" height="104.13" rx="2.5" fill="url(#barPeak)"><title>17:00 - 71 commits</title></rect>
     <rect x="282.62" y="117.60" width="9.01" height="48.40" rx="2.5" fill="url(#barGrad)"><title>18:00 - 33 commits</title></rect>
     <rect x="295.87" y="67.73" width="9.01" height="98.27" rx="2.5" fill="url(#barPeak)"><title>19:00 - 67 commits</title></rect>
-    <rect x="309.12" y="70.67" width="9.01" height="95.33" rx="2.5" fill="url(#barPeak)"><title>20:00 - 65 commits</title></rect>
+    <rect x="309.12" y="70.67" width="9.01" height="95.33" rx="2.5" fill="url(#barGrad)"><title>20:00 - 65 commits</title></rect>
     <rect x="322.37" y="133.73" width="9.01" height="32.27" rx="2.5" fill="url(#barGrad)"><title>21:00 - 22 commits</title></rect>
     <rect x="335.62" y="116.13" width="9.01" height="49.87" rx="2.5" fill="url(#barGrad)"><title>22:00 - 34 commits</title></rect>
     <rect x="348.87" y="92.67" width="9.01" height="73.33" rx="2.5" fill="url(#barGrad)"><title>23:00 - 50 commits</title></rect>
@@ -82,6 +82,6 @@
   </g>
 
   <!-- Footer -->
-  <text x="20" y="201" class="footer">661 commits registrados</text>
+  <text x="20" y="201" class="footer">669 commits registrados</text>
   <text x="360" y="201" text-anchor="end" class="footer">Hora local Madrid (UTC+1)</text>
 </svg>
